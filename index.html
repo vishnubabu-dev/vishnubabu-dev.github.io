@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vishnu Babu — Backend & Systems</title>
+<meta name="description" content="Vishnu Babu, B.Tech CSE '29 at SRM KTR. Backend systems, concurrency, AIoT. Deployed projects with verified metrics.">
+<style>
+:root{--bg:#0b0e13;--panel:#11161f;--line:#1f2937;--text:#e5e9f0;--muted:#94a3b8;--accent:#38bdf8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:880px;margin:0 auto;padding:64px 20px 48px}
+h1{font-size:2.4rem;letter-spacing:-.02em}
+.sub{color:var(--accent);font-weight:600;margin-top:4px}
+.focus{color:var(--muted);margin-top:12px;max-width:640px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btns a{border:1px solid var(--line);background:var(--panel);color:var(--text);padding:9px 16px;border-radius:8px;text-decoration:none;font-size:.92rem}
+.btns a:hover{border-color:var(--accent);color:var(--accent)}
+h2{font-size:1.15rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:56px 0 18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.card h3{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:1.05rem}
+.card p{color:var(--muted);font-size:.93rem;flex:1}
+.metric{color:var(--text);font-size:.93rem}
+.badges{display:flex;flex-wrap:wrap;gap:6px}
+.badges span{font-size:.75rem;border:1px solid var(--line);border-radius:999px;padding:2px 9px;color:var(--muted)}
+.links{display:flex;gap:16px;font-size:.92rem}
+.links a{color:var(--accent);text-decoration:none}
+.links a:hover{text-decoration:underline}
+.strip{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:18px 20px;color:var(--muted);font-size:.94rem}
+.strip b{color:var(--text)}
+footer{color:var(--muted);font-size:.85rem;margin-top:56px;border-top:1px solid var(--line);padding-top:18px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Vishnu Babu</h1>
+  <div class="sub">B.Tech CSE '29 @ SRM Institute of Science and Technology, Kattankulathur</div>
+  <p class="focus">Backend systems, concurrency, and AIoT — deployed projects with measured, verified results.</p>
+  <div class="btns">
+    <a href="https://github.com/vishnubabu-dev">GitHub</a>
+    <a href="https://www.linkedin.com/in/vishnu-babu-7710aa458/">LinkedIn</a>
+    <a href="mailto:bkvishnuofc@gmail.com">Email</a>
+    <a href="Vishnu_Babu_SDE_Intern_Public.pdf" download>Download Resume</a>
+  </div>
+
+  <h2>Featured Systems</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>labslot-core</h3>
+      <p>Conflict-free campus lab/room booking API with JWT role auth, FIFO waitlist auto-promotion, and audit log.</p>
+      <div class="metric">32 concurrent HTTP racers → 1×201, 31×409, 0 double-bookings (0.36s). Index cut 100k-row search p95 3.7× (0.108→0.029 ms).</div>
+      <div class="badges"><span>Java 21</span><span>Spring Boot</span><span>PostgreSQL</span><span>JWT</span><span>Docker</span></div>
+      <div class="links"><a href="https://labslot-core.vercel.app">Live Demo</a><a href="https://github.com/vishnubabu-dev/labslot-core">Repo</a></div>
+    </div>
+    <div class="card">
+      <h3>forgecache</h3>
+      <p>Thread-safe LRU cache server from scratch: 16 hash shards, per-key TTL, WAL persistence, Redis-style TCP protocol.</p>
+      <div class="metric">1,630,554 ops/s at 8 threads (2.86× vs single mutex), p99 29.57µs, 84.8% Zipf hit rate. 65/65 checks.</div>
+      <div class="badges"><span>C++17</span><span>CMake</span><span>TCP</span><span>WAL</span><span>Concurrency</span></div>
+      <div class="links"><a href="https://vishnubabu-dev.github.io/forgecache/">Benchmark Report</a><a href="https://github.com/vishnubabu-dev/forgecache">Repo</a></div>
+    </div>
+    <div class="card">
+      <h3>coldchain-sentinel</h3>
+      <p>AIoT cold-storage monitoring: edge filtering, EWMA + rolling z-score anomaly detection, live WebSocket dashboard.</p>
+      <div class="metric">Precision 1.0 / recall 0.95 (19/20), 14-min median detection on injected synthetic faults. Edge filtering cuts bandwidth 55.8%.</div>
+      <div class="badges"><span>Python</span><span>FastAPI</span><span>WebSockets</span><span>PostgreSQL</span><span>AIoT</span></div>
+      <div class="links"><a href="https://coldchain-sentinel-psi.vercel.app">Live Demo</a><a href="https://github.com/vishnubabu-dev/coldchain-sentinel">Repo</a></div>
+    </div>
+  </div>
+
+  <h2>Skills &amp; Core Coursework</h2>
+  <div class="strip">
+    <b>Languages:</b> C++ · Java · Python · SQL · JavaScript &nbsp;|&nbsp;
+    <b>Backend:</b> Spring Boot · FastAPI · REST · JWT · WebSockets &nbsp;|&nbsp;
+    <b>Data:</b> PostgreSQL · MySQL · Indexing · Transactions &nbsp;|&nbsp;
+    <b>Tools:</b> Git · Docker · CMake · Linux · CI/CD<br>
+    <b>Coursework:</b> Data Structures &amp; Algorithms · Operating Systems · Computer Organization &amp; Architecture · OOP · AIoT
+  </div>
+
+  <footer>Open to SWE / Backend / AIoT internships (2027).</footer>
+</main>
+</body>
+</html>
